@@ -32,10 +32,14 @@
   ],
   "downloads": {
     "xmb10": {
-      "version": "0.2.1",
-      "file_name": "downloads/com.wristfeed.band.release.0.2.1.rpk",
-      "versionCode": 3,
+      "version": "0.2.2",
+      "file_name": "downloads/com.wristfeed.band.release.0.2.2.rpk",
+      "versionCode": 4,
       "updatelogs": [
+        {
+          "version": "0.2.2",
+          "content": "手环 9：看文章时正文里的图片改成「点开看」，单独一页显示，修复往下滑时手环重启。各机型都少占一些内存。"
+        },
         {
           "version": "0.2.1",
           "content": "修复：手环 9 上腕读的应用图标过大，图标改小了。"
@@ -47,10 +51,14 @@
       ]
     },
     "xmb10nfc": {
-      "version": "0.2.1",
-      "file_name": "downloads/com.wristfeed.band.release.0.2.1.rpk",
-      "versionCode": 3,
+      "version": "0.2.2",
+      "file_name": "downloads/com.wristfeed.band.release.0.2.2.rpk",
+      "versionCode": 4,
       "updatelogs": [
+        {
+          "version": "0.2.2",
+          "content": "手环 9：看文章时正文里的图片改成「点开看」，单独一页显示，修复往下滑时手环重启。各机型都少占一些内存。"
+        },
         {
           "version": "0.2.1",
           "content": "修复：手环 9 上腕读的应用图标过大，图标改小了。"
@@ -62,10 +70,14 @@
       ]
     },
     "xmb10p": {
-      "version": "0.2.1",
-      "file_name": "downloads/com.wristfeed.band.release.0.2.1.rpk",
-      "versionCode": 3,
+      "version": "0.2.2",
+      "file_name": "downloads/com.wristfeed.band.release.0.2.2.rpk",
+      "versionCode": 4,
       "updatelogs": [
+        {
+          "version": "0.2.2",
+          "content": "手环 9：看文章时正文里的图片改成「点开看」，单独一页显示，修复往下滑时手环重启。各机型都少占一些内存。"
+        },
         {
           "version": "0.2.1",
           "content": "修复：手环 9 上腕读的应用图标过大，图标改小了。"
@@ -77,10 +89,14 @@
       ]
     },
     "xmb11": {
-      "version": "0.2.1",
-      "file_name": "downloads/com.wristfeed.band.release.0.2.1.rpk",
-      "versionCode": 3,
+      "version": "0.2.2",
+      "file_name": "downloads/com.wristfeed.band.release.0.2.2.rpk",
+      "versionCode": 4,
       "updatelogs": [
+        {
+          "version": "0.2.2",
+          "content": "手环 9：看文章时正文里的图片改成「点开看」，单独一页显示，修复往下滑时手环重启。各机型都少占一些内存。"
+        },
         {
           "version": "0.2.1",
           "content": "修复：手环 9 上腕读的应用图标过大，图标改小了。"
@@ -92,10 +108,14 @@
       ]
     },
     "xmb11nfc": {
-      "version": "0.2.1",
-      "file_name": "downloads/com.wristfeed.band.release.0.2.1.rpk",
-      "versionCode": 3,
+      "version": "0.2.2",
+      "file_name": "downloads/com.wristfeed.band.release.0.2.2.rpk",
+      "versionCode": 4,
       "updatelogs": [
+        {
+          "version": "0.2.2",
+          "content": "手环 9：看文章时正文里的图片改成「点开看」，单独一页显示，修复往下滑时手环重启。各机型都少占一些内存。"
+        },
         {
           "version": "0.2.1",
           "content": "修复：手环 9 上腕读的应用图标过大，图标改小了。"
@@ -107,10 +127,14 @@
       ]
     },
     "xmb9": {
-      "version": "0.2.1",
-      "file_name": "downloads/com.wristfeed.band.release.0.2.1.rpk",
-      "versionCode": 3,
+      "version": "0.2.2",
+      "file_name": "downloads/com.wristfeed.band.release.0.2.2.rpk",
+      "versionCode": 4,
       "updatelogs": [
+        {
+          "version": "0.2.2",
+          "content": "手环 9：看文章时正文里的图片改成「点开看」，单独一页显示，修复往下滑时手环重启。各机型都少占一些内存。"
+        },
         {
           "version": "0.2.1",
           "content": "修复：手环 9 上腕读的应用图标过大，图标改小了。"
@@ -122,10 +146,14 @@
       ]
     },
     "xmb9p": {
-      "version": "0.2.1",
-      "file_name": "downloads/com.wristfeed.band.release.0.2.1.rpk",
-      "versionCode": 3,
+      "version": "0.2.2",
+      "file_name": "downloads/com.wristfeed.band.release.0.2.2.rpk",
+      "versionCode": 4,
       "updatelogs": [
+        {
+          "version": "0.2.2",
+          "content": "手环 9：看文章时正文里的图片改成「点开看」，单独一页显示，修复往下滑时手环重启。各机型都少占一些内存。"
+        },
         {
           "version": "0.2.1",
           "content": "修复：手环 9 上腕读的应用图标过大，图标改小了。"
